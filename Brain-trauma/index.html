@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brain Trauma — Train Your Mind</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Brain Trauma home">
+      <span class="brand-mark">BT</span>
+      <span>BRAIN TRAUMA</span>
+    </a>
+    <div class="status">
+      <span id="streak">🔥 0 day streak</span>
+      <span id="xp">0 XP</span>
+      <button id="themeButton" class="icon-button" type="button" aria-label="Switch to dark mode">🌙</button>
+      <button id="soundButton" class="icon-button" type="button" aria-label="Toggle sound">🔊</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="screen active">
+      <div class="hero">
+        <p class="eyebrow">Daily mind workout</p>
+        <h1>Train your mind.<br><em>Beat your limits.</em></h1>
+        <p>Sharpen concentration, memory, logic and reaction speed with fast challenges.</p>
+      </div>
+
+      <section class="mode-grid" aria-label="Training modes">
+        <button class="mode-card" data-mode="focus">
+          <span class="mode-icon">◎</span>
+          <span><strong>Focus Lab</strong><small>Spot patterns and targets</small></span>
+        </button>
+        <button class="mode-card" data-mode="memory">
+          <span class="mode-icon">▦</span>
+          <span><strong>Memory Vault</strong><small>Recall sequences and positions</small></span>
+        </button>
+        <button class="mode-card" data-mode="logic">
+          <span class="mode-icon">◇</span>
+          <span><strong>Logic Arena</strong><small>Solve number and shape patterns</small></span>
+        </button>
+        <button class="mode-card" data-mode="speed">
+          <span class="mode-icon">ϟ</span>
+          <span><strong>Speed Circuit</strong><small>React before time runs out</small></span>
+        </button>
+      </section>
+
+      <section class="difficulty-panel">
+        <h2>Choose difficulty</h2>
+        <div class="difficulty-options" role="radiogroup">
+          <button class="difficulty active" data-level="1" role="radio" aria-checked="true">01 <span>Easy</span></button>
+          <button class="difficulty" data-level="2" role="radio" aria-checked="false">02 <span>Medium</span></button>
+          <button class="difficulty" data-level="3" role="radio" aria-checked="false">03 <span>Hard</span></button>
+        </div>
+      </section>
+    </section>
+
+    <section id="game" class="screen">
+      <div class="game-header">
+        <button id="backButton" class="back-button" type="button">← Modes</button>
+        <div>
+          <span id="modeLabel" class="eyebrow">Focus Lab</span>
+          <h2 id="roundLabel">Round 1 / 5</h2>
+        </div>
+        <div class="timer" aria-label="Round timer"><span id="timer">15</span>s</div>
+      </div>
+      <article class="challenge">
+        <p id="prompt" class="prompt"></p>
+        <div id="answers" class="answers"></div>
+      </article>
+    </section>
+
+    <section id="result" class="screen">
+      <div class="result-card">
+        <span class="result-icon">✓</span>
+        <p class="eyebrow">Round complete</p>
+        <h2 id="resultTitle">Nice work.</h2>
+        <p id="resultText"></p>
+        <button id="nextButton" class="primary-button" type="button">Next round</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
